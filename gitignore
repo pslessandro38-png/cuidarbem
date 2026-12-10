@@ -1,0 +1,19 @@
+# Dados dos usuários e fotos de documentos: NUNCA enviar ao GitHub
+cuidarbem.db
+*.db
+uploads_privados/
+
+# Segredos e configurações locais
+.env
+assetlinks.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / sistema
+.vscode/
+.DS_Store
+Thumbs.db
